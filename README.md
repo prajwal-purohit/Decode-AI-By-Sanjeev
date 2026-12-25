@@ -1,2 +1,2 @@
 # Decode-AI-By-Sanjeev
-AIML Course. 
+AIML Course.
