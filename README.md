@@ -1,128 +1,73 @@
-# Decode AI by Sanjeev — AI & Machine Learning Learning Portfolio
+# Decode AI by Sanjeev — Python & AI Study Portfolio
 
-**Python · NumPy · pandas · Exploratory Data Analysis · Feature Engineering**
+Personal study notes and Jupyter notebooks from my learning journey with Decode AI by Sanjeev. This repository separates my own practice notebooks from course-provided reference materials so readers can navigate both without confusing the two.
 
-A structured collection of my hands-on notes, Jupyter notebooks, exercises, and datasets from the *Decode AI by Sanjeev* learning program. This repository documents how I study and implement data science fundamentals—from writing Python programs and manipulating arrays to investigating datasets and preparing features for machine learning.
+[My Python notebooks](1.%20Python) · [Course introduction](0.%20Introduction%20to%20Course) · [Reference materials](Materials-by-Sanjeev/) · [Professional portfolio](https://prajwalpurohit.vercel.app/)
 
-> **Scope:** This is a personal coursework and practice repository, not an official course distribution or a production ML application. The material currently covers Python, NumPy, pandas, EDA and feature engineering. Additional machine-learning topics should be documented here only once they are added to the repository.
+## My study notebooks
 
-## Explore the coursework
-
-| Module | What you'll learn | Explore |
-| --- | --- | --- |
-| **0 · Introduction** | Course introduction, learning resources and interview-pattern references | [Open](0.%20Introduction/) |
-| **1 · Python** | Fundamentals, data types, control flow, collections, functions, OOP, exceptions, scope, file handling, database programming, modules and multithreading | [Open](1.%20Python/) |
-| **2 · NumPy** | Array creation, indexing, slicing, mathematical operations, statistics and linear algebra | [Open](2.%20Numpy/) |
-| **3 · pandas** | DataFrames, data manipulation, dates, multi-indexing, pivot tables, visualization and SQL on DataFrames | [Open](3.%20Pandas/) |
-| **4 · EDA & Feature Engineering** | Seaborn-based analysis, missing data, outliers, categorical encoding, feature creation, scaling and data leakage | [Open](4.%20EDA%20and%20Feature%20Engineering/) |
-
-## Selected hands-on notebooks
-
-The following examples are available in the repository and provide a quick starting point for technical reviewers.
-
-| Focus | Notebook |
+| Section | Contents |
 | --- | --- |
-| Python functions | [Functions in Python](1.%20Python/1.09%20Functions%20in%20Python/1.9_notes_Functions_in_Python.ipynb) |
-| Python exception handling | [Exception Handling](1.%20Python/1.11%20Exception%20Handling%20in%20Python/1.11_code_Exception_Handling_in_Python.ipynb) |
-| NumPy array operations | [Indexing, Slicing & Subsetting](2.%20Numpy/4.07_Code_Indexing_Slicing_Subsetting.ipynb) |
-| NumPy statistics | [Statistics and Linear Algebra](2.%20Numpy/4.09_Code_Statistics_and_Linear_Algebra.ipynb) |
-| pandas transformations | [Advanced DataFrame Operations](3.%20Pandas/5.04%20Key%20DataFrame%20Opearations/5.04_Code_DataFrame_Advanced_Operations.ipynb) |
-| pandas reshaping | [MultiIndexing and Pivot Tables](3.%20Pandas/5.06%20MultiIndexing%20%26%20Pivot%20Table/5.06_Code_MultiIndexing_and_Pivot_Tables.ipynb) |
-| Data visualization | [pandas Data Visualization](3.%20Pandas/5.07%20Data%20Visualization%20in%20Pandas/5.07_Code_Data_Visualization.ipynb) |
-| Practical EDA | [Housing Dataset Analysis](4.%20EDA%20and%20Feature%20Engineering/6.02%20EDA%20in%20Seaborn/6.02_Code_EDA_Housing_Dataset.ipynb) |
-| Missing-data treatment | [Handling Null Values](4.%20EDA%20and%20Feature%20Engineering/6.04%20Handling%20Missing%20Values/6.04_Code_Handling_Null_Values.ipynb) |
-| Feature processing | [Categorical Encoding](4.%20EDA%20and%20Feature%20Engineering/6.05%20Categorical%20Data%20Encoding/6.05_Code_Handling_Categorical_data.ipynb) |
-| Feature normalization | [Feature Scaling](4.%20EDA%20and%20Feature%20Engineering/6.07%20Feature%20Scaling/6.07_Code_Feature_Scaling.ipynb) |
-| ML methodology | [Data Leakage](4.%20EDA%20and%20Feature%20Engineering/6.08%20Data%20Leakage/6.08_Data_Leakage.ipynb) |
+| [Course introduction](0.%20Introduction%20to%20Course) | Learning resources and introduction |
+| [Python](1.%20Python) | Anaconda, Jupyter, data types, execution model, control flow, collections, functions, exception handling, scope, files, database programming, generics, modules and multithreading |
 
-## How I approach data science
+### Selected notebooks
 
-I use the coursework to build practical competency in a progressive sequence:
+- [Python introduction](1.%20Python/1.2%20Introduction%20to%20Python%20and%20DataTypes/1.2.1%20Introduction%20to%20Python.ipynb)
+- [Control flow](1.%20Python/1.4%20Control%20Flow/1.4.2%20Loops%20and%20Loop%20Controls.ipynb)
+- [Functions](1.%20Python/1.8%20Functions/1.8.1%20Introduction%20to%20Functions.ipynb)
+- [Exception handling](1.%20Python/1.10%20Exception%20Handling/1.10.1%20Exception%20Handling.ipynb)
+- [Database programming](1.%20Python/1.13%20Database%20Programming/1.13.1%20Database%20Programming.ipynb)
+- [Multithreading](1.%20Python/1.16%20Multithreading/1.16.1%20Multithreading.ipynb)
 
-**Python programming → numerical computing → tabular data analysis → visualization and EDA → feature preparation → machine-learning readiness**
+## Course reference materials
 
-In particular, the exploratory analysis and feature-engineering modules cover key preparation concepts such as handling missing values, detecting outliers, encoding categories, feature scaling, and recognizing data leakage.
+The separate `Materials-by-Sanjeev/` directory contains reference material supplied through the course. Its presence does not mean I have completed every module.
 
-## Repository structure
+- [0. Getting Started](Materials-by-Sanjeev/0.%20Getting%20Started)
+- [01. Core Python - Basic to Advanced](Materials-by-Sanjeev/01.%20Core%20Python%20-%20Basic%20to%20Advanced)
+- [02. DSA with Python - Basic to Advanced](Materials-by-Sanjeev/02.%20DSA%20with%20Python%20-%20Basic%20to%20Advanced)
+- [03. DSA Coding Practice - Basic to Advanced](Materials-by-Sanjeev/03.%20DSA%20Coding%20Practice%20-%20Basic%20to%20Advanced)
+- [04. Complete NumPy - Basic to Advanced](Materials-by-Sanjeev/04.%20Complete%20NumPy%20-%20Basic%20to%20Advanced)
+- [05. Complete Pandas - Basic to Advanced](Materials-by-Sanjeev/05.%20Complete%20Pandas%20-%20Basic%20to%20Advanced)
+- [06. EDA & Feature Engineering - Basic to Advanced](Materials-by-Sanjeev/06.%20EDA%20%26%20Feature%20Engineering%20-%20Basic%20to%20Advanced)
+- [07. ML Coding Practice - Basic to Advanced](Materials-by-Sanjeev/07.%20ML%20Coding%20Practice%20-%20Basic%20to%20Advanced)
 
-The folders below reflect the **existing repository layout**, which has been left unchanged:
+## Repository layout
 
 ```text
 Decode-AI-By-Sanjeev/
-├── 0. Introduction/
-├── 1. Python/
-│   ├── 1.01 Installation and Hello World/
-│   ├── 1.02 Introduction to Jupyter Notebook/
-│   ├── ...
-│   ├── 1.17 Multithreading in Python/
-│   └── Python-Notes/
-├── 2. Numpy/
-│   └── Numpy-Notes/
-├── 3. Pandas/
-│   ├── 5.01 Introduction to Pandas/
-│   ├── ...
-│   ├── 5.08 SQL for Pandas DataFrame/
-│   └── Pandas-Notes/
-├── 4. EDA and Feature Engineering/
-│   ├── 6.01 Introduction to EDA & Feature Engineering/
-│   ├── ...
-│   ├── 6.08 Data Leakage/
-│   └── EDA and Feature Engineering Notes/
+├── 0. Introduction to Course/   # My introductory learning notes
+├── 1. Python/                   # My Python notebooks
+├── Materials-by-Sanjeev/        # Course reference materials
 ├── .gitattributes
 └── README.md
 ```
 
-Each learning module contains topic-specific notebooks, notes, illustrations, or example datasets as applicable. Some subfolders include their own detailed README files.
-
-## Getting started
-
-You can browse any notebook directly on GitHub or run it locally.
-
-**1. Clone the repository**
+## Run notebooks locally
 
 ```bash
 git clone https://github.com/prajwal-purohit/Decode-AI-By-Sanjeev.git
 cd Decode-AI-By-Sanjeev
-```
-
-**2. Create a Python environment**
-
-```bash
 python -m venv .venv
 ```
 
-Activate it:
-
-- Windows PowerShell: `.venv\Scripts\Activate.ps1`
-- Windows Command Prompt: `.venv\Scripts\activate.bat`
-- macOS / Linux: `source .venv/bin/activate`
-
-**3. Install common notebook tools**
+Activate the environment with `.venv\Scripts\Activate.ps1` on Windows PowerShell or `source .venv/bin/activate` on macOS/Linux.
 
 ```bash
 python -m pip install jupyterlab numpy pandas matplotlib seaborn scipy openpyxl duckdb
 jupyter lab
 ```
 
-This is a practical starter set, **not a tested or pinned dependency manifest**. Check the imports in each notebook for any additional requirements. Database examples may use SQLite and local files. Open notebooks from their original folders so relative paths to images and datasets work as expected.
+This is a starter set, not an independently tested or pinned dependency manifest. Check individual notebook imports, and open each notebook from its original folder for relative file paths.
 
-## Skills demonstrated
+## Scope and attribution
 
-- **Python:** control flow, collections, functions, object-oriented programming, error handling, files, modules and concurrency concepts.
-- **Numerical computing:** NumPy arrays, mathematical operations and descriptive statistics.
-- **Data manipulation:** pandas DataFrames, filtering, aggregation, joins, indexing, reshaping and time-series-oriented operations.
-- **Visualization:** tabular and statistical plotting with pandas, Matplotlib and Seaborn.
-- **EDA and feature engineering:** investigating data quality, handling nulls/outliers, transforming categorical features and scaling numerical values.
-
-## Notes on reproducibility and attribution
-
-This is an evolving learning archive. Individual notebooks may contain saved outputs or depend on specific versions and local data paths; reproducibility has not been independently verified for every file. Some PDF notes and illustrations may be course-provided or third-party materials: their original ownership and reuse terms apply.
-
-The course name identifies the source of the learning journey. This is **my independent practice repository**, not an official repository or endorsement by the course creator.
+- This is an evolving learning archive, not a production application or evidence of course completion.
+- References, illustrations, datasets and course materials remain subject to their original ownership and reuse terms.
+- The repository is an independent learning record, not an official course repository or endorsement.
+- Notebooks may have saved outputs and local dependencies. Reproducibility has not been independently verified for every exercise.
 
 ## Author
 
-**Prajwal Purohit**  
-Building practical foundations in Python, data analysis, EDA, and machine learning.
-
-[GitHub Profile](https://github.com/prajwal-purohit)
+**Prajwal Purohit** · [GitHub](https://github.com/prajwal-purohit) · [Portfolio](https://prajwalpurohit.vercel.app/)
